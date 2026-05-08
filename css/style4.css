@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: 'Noto Serif TC', serif;
+}
+body{
+    background-color: #fefee9;
+}
+.block{
+    position: relative;
+    width: 100%;
+    
+}
+
+.block nav{
+    display: flex;
+    background: #19376D;
+    margin: 0 auto;
+    height: 80px;
+    text-align:center;
+
+}
+
+nav .content{
+    display: flex;
+    align-items: center;
+}
+nav .content .link{
+    margin-left: 750px;
+    font-size: 20px;
+    display: flex;
+}
+.content .logo a{
+    color: #FCFFE7;
+    font-size: 38px;
+    font-weight: 600;
+    justify-content: flex-start;
+    margin-left: 15px;
+    font-family: 'Great Vibes', cursive;
+    letter-spacing: 2px;
+}
+
+.content .link li{
+    list-style: none;
+
+}
+.content .link li a{
+    color: #FCFFE7;
+    font-weight: 500;
+    padding: 9px 18px;
+    border-radius: 5px;
+    transition: 0.3s;
+
+}
+.content .link li:hover a{
+    background: #576CBC;
+}
+
+
+#main{
+    margin-left: 90px;
+}
+.container{
+    display: inline-block;
+    margin-left: 270px;
+}
+.dataform{
+    border: 1px;
+    border-radius: 25px;
+    padding: 20px;
+    padding-left: 30px;
+    width: 700px;
+    margin-right: 40px;
+    margin-bottom: 20px;
+    background-color: white;
+    color: #19376D;
+}
+
+.reply{
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.reply button{
+    font-size: 15px;
+    cursor: pointer;
+    height: 50px;
+    padding: 10px;
+    border: 2px solid #19376D ;
+    border-radius: 70px;
+    background-color: #19376D;
+    color: #FCFFE7;
+}
+
+.reply span{
+    margin-left: 30px;
+}
+
+.reply button:hover{
+    border: 2px solid #A5D7E8 ;
+    color: #19376D;
+    background-color: #A5D7E8;
+    
+}
+

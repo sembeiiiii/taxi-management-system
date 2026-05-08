@@ -1,0 +1,85 @@
+
+.table{
+    top: 50%;
+    left: 50%;
+    width: 600px;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    border-radius: 15px;
+    background-color: white;
+
+}
+
+.table h1{
+    text-align: center;
+    padding: 0 0 20px 0;
+    border-bottom: 1px solid #7F7FD5;
+    color: #7F7FD5;
+}
+
+.table form{
+    text-align: left;
+    padding: 10px 40px;
+
+}
+
+.table_input{
+    font-size: 18px;
+    color: #86A8E7;
+    font-weight: bold;
+}
+
+.table_input input{
+    width: 100%;
+    padding: 0 5px;
+    height: 35px;
+    font-size: 16px;
+    border-radius: 25px;
+    border-color: #7F7FD5;
+}
+
+.shortselect{
+    height: 28px;
+    width: 100px;
+    border-radius: 25px;
+    border-color: #7F7FD5;
+}
+
+.memo{
+    border-radius: 15px;
+    border-color: #7F7FD5;
+}
+
+input[type="submit"],input[type="reset"]{
+    width: 95px;
+    height: 40px;
+    border: 1px solid;
+    border-radius: 15px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-right: 10px;
+    border-color: #252525;
+    color: #252525;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover{
+    border-color: #7F7FD5;
+    background-color: #86A8E7;
+    color: white;
+    transition: 0.5s;
+}
+input[type="reset"]:hover{
+    border-color: #7F7FD5;
+    background-color: #86A8E7;
+    color: white;
+    transition: 0.5s;
+}
+
+.move{
+    margin-left: 300px;
+}
+.phone input{
+    width: 30%;
+}
+

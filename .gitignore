@@ -1,0 +1,15 @@
+# 真實的資料庫連線設定（含密碼），不要上傳
+db.php
+
+# 系統檔
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 暫存
+*.log
+*.tmp

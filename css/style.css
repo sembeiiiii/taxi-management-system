@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Noto Serif TC', serif;
+}
+
+button{
+    position: relative;
+    height: 60px;
+    width: 200px;
+    margin: 0 250px;
+    border-radius: 35px;
+    border: none;
+    outline: none;
+    background-color: #111;
+    color: #fff;
+    font-size: 25px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+button:hover{
+    background: linear-gradient(90deg, #03a9f4,#f441a5,#ffeb3b,#03a9f4);
+    background-size: 400%;
+}
+
+button:before{
+    content: '';
+    position: absolute;
+    background: inherit;
+    border-radius: 50px;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    filter: blur(20px);
+    opacity: 0;
+    transition: opcaity 0.5s;
+}
+
+button:hover:before{
+    opacity: 1;
+    z-index: -1;
+}
+
+button:hover{
+    z-index: 1;
+    animation: glow 8s linear infinite;
+}
+
+@keyframes glow{
+    0%{
+        background-position: 0%;
+    }
+    100%{
+        background-position: 400%;
+    }
+}
